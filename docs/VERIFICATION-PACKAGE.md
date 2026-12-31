@@ -116,7 +116,7 @@ reader can run the shipped checker against the shipped artifact and reproduce th
 output byte for byte:
 
 ```sh
-cd ./package && ./checker/aelcheck --json --keys inputs/keys artifact
+(cd ./package && ./checker/aelcheck --json --keys inputs/keys artifact)
 ```
 
 ## Validate a package
