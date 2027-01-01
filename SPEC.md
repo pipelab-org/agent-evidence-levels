@@ -193,6 +193,8 @@ This contract bounds replay rather than eliminating it. An authenticated `curren
 
 **The verification limit.** A signed package proves that the verifier signed its manifest; it cannot prove that the named command ran or that the verifier reported it truthfully. Carrying the artifact, inputs, results, and corpus result makes the claim replayable and therefore falsifiable. A relying party still chooses which verifier identity, checker implementation, and status authority to trust. Replay can expose a false result; packaging cannot make dishonesty impossible.
 
+**Open question: detection latency.** For a forgery or omission that a rung can detect, how often would a recorder need to publish checkpoints, and who would have to check them, on what schedule, to bound the time to detection? The heartbeat interval and tolerance constrain spacing between records. AEL-3 requires chain heads to be registered at a declared cadence. Neither sets a schedule for checking the evidence. Section 5 still requires verification for a public grade. No rung guarantees detection by a deadline.
+
 **Per-rung limits, restated plainly:**
 
 - **AEL-0** does not see tail truncation, does not see fabrication, and says nothing about completeness.
